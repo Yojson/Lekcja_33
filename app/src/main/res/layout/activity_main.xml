@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Liczba dni pobytu"
+            android:textSize="18sp" />
+
+        <EditText
+            android:id="@+id/edit_text_days"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Rodzaj transportu"
+            android:textSize="18sp" />
+
+        <RadioGroup
+            android:id="@+id/radio_group_transport"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/radio_own"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dojazd własny (0 zł)" />
+
+            <RadioButton
+                android:id="@+id/radio_bus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Autokar (100 zł)" />
+
+            <RadioButton
+                android:id="@+id/radio_plane"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Samolot (500 zł)" />
+
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Opcje dodatkowe"
+            android:textSize="18sp" />
+
+        <CheckBox
+            android:id="@+id/check_box_breakfast"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Śniadania (30 zł / dzień)" />
+
+        <CheckBox
+            android:id="@+id/check_box_guide"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Przewodnik (150 zł jednorazowo)" />
+
+        <Button
+            android:id="@+id/button_calculate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="OBLICZ KOSZT" />
+
+        <Button
+            android:id="@+id/button_reset"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="RESETUJ" />
+
+    </LinearLayout>
+
+</ScrollView>

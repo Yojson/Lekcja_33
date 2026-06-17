@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Kalkulator Wycieczki</string>
+
+    <string name="days">Liczba dni pobytu</string>
+    <string name="transport">Rodzaj transportu</string>
+    <string name="extras">Opcje dodatkowe</string>
+
+    <string name="own_transport">Dojazd własny (0 zł)</string>
+    <string name="bus_transport">Autokar (100 zł)</string>
+    <string name="plane_transport">Samolot (500 zł)</string>
+
+    <string name="breakfast">Śniadania (30 zł / dzień)</string>
+    <string name="guide">Przewodnik (150 zł jednorazowo)</string>
+
+    <string name="calculate">OBLICZ KOSZT</string>
+    <string name="reset">RESETUJ</string>
+</resources>
